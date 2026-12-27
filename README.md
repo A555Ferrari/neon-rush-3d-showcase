@@ -1,40 +1,61 @@
 # Neon Rush 3D
 
-![Nachtfahrt auf der Küstenstrasse](bilder/nacht.jpg)
+![Rennen auf der Küstenstrasse, im Hintergrund verschneite Berge](bilder/rennen.jpg)
 
-Mein eigenes Open-World-Rennspiel. Angefangen hat es als kleines Browserspiel in einer einzigen HTML-Datei. Dann wollte ich echtes 3D und habe in Godot von vorne begonnen.
+Ein Open-World-Rennspiel auf einer eigenen Insel. Angefangen hat es als kleines Browserspiel in einer einzigen HTML-Datei. Dann wollte ich echtes 3D und habe im November 2026 in Godot von vorne begonnen. Alle Bilder hier sind direkt aus dem Spiel.
 
-## Hier gibt es keinen Code. Warum?
+## Die Insel
 
-Die Automodelle habe ich aus dem Internet und ihre Lizenz ist unklar. Zum Spielen für mich ist das okay, zum Verteilen nicht. Also bleibt das Spiel privat, und hier steht wenigstens, was drinsteckt.
+![Karte der Insel mit Strassen, Städten, Rennen und Tankstellen](bilder/karte.jpg)
 
-## Was es kann
+Rund 11 × 8 km mit etwa 180 km Strasse: zwei Städte, drei Dörfer, Küstenstrasse, Autobahn ohne Limit, Berge mit Schnee, Seen, Wald und Dünen. Quer durch den Gletscher führt ein 2,2 km langer Tunnel.
 
-- **Eine Insel, rund 11 × 8 km:** Küstenstrasse, Autobahn ohne Limit, zwei Städte, Berge mit Schnee und etwa 180 km Strasse
-- **16 Autos**, jedes mit eigenem Motorsound
-- **Arcade oder Simulation**, umschaltbar während der Fahrt
-- **Verkehr, der sich an Regeln hält:** Er blinkt, wartet an Ampeln und hupt, wenn man im Weg steht
-- **Polizei** mit Strassensperren und Helikopter. Im Tunnel sieht er einen nicht.
-- **Wetter und Tageszeit:** Regnet es unten, schneit es oben
-- **Geisterauto:** Man fährt gegen die eigene Bestzeit
-- Rund 900 Verkehrsschilder nach Schweizer Vorbild und Kühe, die ausweichen
+Gezeichnet habe ich davon nichts. Python-Skripte berechnen Küste, Berge und Flüsse und legen danach das ganze Strassennetz hinein, mit Brücken und Einmündungen.
 
-![Tagfahrt durch die Dünen](bilder/wueste.jpg)
+## Was man machen kann
 
-*Beide Bilder zeigen einen frühen Stand.*
+| | |
+|---|---|
+| ![Garage mit Farben und Lackarten](bilder/garage.jpg) | ![Übersicht der Rennen](bilder/rennliste.jpg) |
+| **16 Autos**, jedes mit eigenem Motorsound. Lack, Felgen, Fahrwerk und Leistung lassen sich ändern. | **Rennen, Rallye, Drift und Drag**, gegen Computergegner oder gegen die eigene Bestzeit als Geisterauto. |
+| ![Verfolgung in der Nacht mit Helikopter](bilder/polizei.jpg) | ![Blitzer in der Stadt: 191 statt 80 km/h](bilder/stadt.jpg) |
+| **Polizei** in vier Stufen, mit Strassensperren und Helikopter. Im Tunnel sieht er dich nicht. | **Blitzer** gibt es auch. Hier waren es 191 statt 80. |
+| ![Kreuzung mit Ampeln und gelben Fussgängerstreifen](bilder/kreuzung.jpg) | ![Fahrt am Strand](bilder/strand.jpg) |
+| **Verkehr mit Regeln:** Er blinkt, wartet an Ampeln und hupt, wenn man im Weg steht. Rund 900 Schilder nach Schweizer Vorbild. | **Neben der Strasse** geht es weiter: Strandpiste rund um die Insel, Schotterwege und Dünen. |
 
-## Worauf ich stolz bin
+Dazu Tag und Nacht, Regen und Gewitter (in den Bergen schneit es dann), Tankstellen mit Werkstatt und Kühe, die ausweichen. Beim Fahren kann man zwischen Arcade und Simulation umschalten.
 
-**Die Insel ist berechnet.** Python-Skripte erzeugen Küste, Berge, Flüsse und das ganze Strassennetz mit Brücken und Einmündungen.
+## Was technisch dahintersteckt
 
 **Die Motoren sind keine Aufnahmen.** Ein kleines C-Programm berechnet den Klang jedes Autos.
 
-**Das Spiel prüft sich selbst.** Ein Testlauf misst an allen Strassenenden und Rampen die Höhe im Abstand von 25 cm und meldet jede Stufe. Ein anderer kontrolliert jedes Verkehrsschild. Von Hand wäre das unmöglich.
+**Das Spiel prüft sich selbst.** Ein Testlauf fährt alle Strassenenden und Rampen ab, misst alle 25 cm die Höhe und meldet jede Stufe. Ein anderer kontrolliert jedes Verkehrsschild: Steht es richtig, sieht man es? Ein dritter wechselt im Spiel Autos, Wetter und Orte und sucht Abstürze.
 
-## Was ich gelernt habe
+**Es passt sich an.** Schafft die Grafikkarte die Bildrate nicht, rechnet das Spiel das Bild kleiner, bis es wieder flüssig läuft.
 
-Fahrphysik ist Geduldsarbeit. Ein Auto, das sich echt anfühlt, entsteht aus vielen kleinen Zahlen. Dazu Godot, Blender, Bildraten auf Mac und Windows, und dass man die Lizenz von Modellen **vorher** anschauen sollte.
+Technik: Godot 4.7, GDScript, Blender, Python und C. Läuft auf Mac und Windows, mit Tastatur oder Controller.
 
-Technik: Godot 4.7, GDScript, Blender, Python, C. Gebaut zusammen mit Claude. Texturen und Himmel stammen von [Poly Haven](https://polyhaven.com) (CC0).
+## Vom ersten Start bis heute
+
+| Version | Datum | Was dazukam |
+|---|---|---|
+| 1.0 | 23. November 2026 | Erste fahrbare Version |
+| 1.9 | 23. Dezember | Computergegner, Polizei, Drift-Wertung |
+| 2.1 | 23. Dezember | Komplett neue Insel mit Autobahn, zwei Städten und Dörfern |
+| 2.5 | 24. Dezember | Navi, Geisterauto, Drag-Rennen, Gewitter und Schnee |
+| 2.6 | 24. Dezember | Schweizer Verkehrsschilder und Tempolimits |
+| 2.7 | 24. Dezember | Tankstellen, Gletschertunnel, Fussgänger und Baustellen |
+| 2.8 | 24. Dezember | Ampeln, neue Tiere, Statistik |
+| 2.9 | 25. Dezember | Ruckler behoben, Karte und Menü neu |
+
+## Gebaut mit Claude
+
+Den grössten Teil des Codes hat Claude (Anthropic) geschrieben. Von mir kommen die Wünsche, das Testfahren und sehr viele Screenshots mit «das hier stimmt noch nicht».
+
+## Warum gibt es hier keinen Code?
+
+Die Automodelle habe ich aus dem Internet, und ihre Lizenz ist unklar. Privat fahren ist das eine, verteilen das andere. Darum bleibt das Spiel vorerst bei mir. Beim nächsten Projekt schaue ich die Lizenz **vorher** an.
+
+Texturen und Himmel stammen von [Poly Haven](https://polyhaven.com) (CC0). Die Automarken gehören ihren Herstellern, das hier ist ein privates Fanprojekt.
 
 Fragen dazu? Gerne als [Issue](../../issues).

@@ -2,7 +2,18 @@
 
 ![Rennen auf der Küstenstrasse, im Hintergrund verschneite Berge](bilder/rennen.jpg)
 
-Ein Open-World-Rennspiel auf einer eigenen Insel. Angefangen hat es als kleines Browserspiel in einer einzigen HTML-Datei. Dann wollte ich echtes 3D und habe im November 2026 in Godot von vorne begonnen. Alle Bilder hier sind direkt aus dem Spiel.
+Ein Open-World-Rennspiel auf einer eigenen Insel. Angefangen hat es als kleines Browserspiel in einer einzigen HTML-Datei. Dann wollte ich echtes 3D und habe im November 2026 in Godot von vorne begonnen. Alle Bilder und Videos hier sind direkt aus dem Spiel.
+
+## In Bewegung
+
+Ein Klick auf das Bild führt zum ganzen Video mit Ton.
+
+| | |
+|---|---|
+| [![Rennen auf der Küstenstrasse](bilder/rennen.webp)](videos/rennen.mp4) | [![Verfolgung in der Nacht mit Strassensperre](bilder/verfolgung.webp)](videos/verfolgung.mp4) |
+| **Küstenrennen:** vom fünften auf den dritten Platz | **Verfolgung:** mitten durch die Strassensperre |
+| [![Drift auf der Passstrasse](bilder/drift.webp)](videos/drift.mp4) | [![Fahrt durch Regen und Schnee](bilder/wetter.webp)](videos/wetter.mp4) |
+| **Drift** auf der Passstrasse | **Wetter:** unten Regen, in den Bergen Schnee |
 
 ## Die Insel
 
@@ -25,6 +36,14 @@ Gezeichnet habe ich davon nichts. Python-Skripte berechnen Küste, Berge und Fl�
 
 Dazu Tag und Nacht, Regen und Gewitter (in den Bergen schneit es dann), Tankstellen mit Werkstatt und Kühe, die ausweichen. Beim Fahren kann man zwischen Arcade und Simulation umschalten.
 
+## Was neu ist
+
+- **Controller:** Das ganze Menü geht jetzt ohne Tastatur. Vorher sprang es bei einer kurzen Stickbewegung im Test 79 Schritte weiter, jetzt genau einen.
+- **Updates von selbst:** Das Spiel holt sich neue Versionen beim Start. Das erste Update war 0,4 MB gross statt fast 2 GB.
+- **Zehn Easter Eggs** sind auf der Insel versteckt. Wer alle findet, bekommt einen Abspann. Wo sie sind, verrate ich hier nicht.
+
+Am schwierigsten war das Update, weil es auch bei Abbruch, falscher Datei oder Absturz nichts kaputt machen darf. Im Test blieb ein Download mittendrin stehen und hängte das ganze Spiel auf. Jetzt bricht es nach 15 Sekunden ab und startet normal.
+
 ## Was technisch dahintersteckt
 
 **Die Motoren sind keine Aufnahmen.** Ein kleines C-Programm berechnet den Klang jedes Autos.
@@ -37,7 +56,7 @@ Technik: Godot 4.7, GDScript, Blender, Python und C. Läuft auf Mac und Windows,
 
 ## Vom ersten Start bis heute
 
-In knapp fünf Wochen gab es 23 Versionen.
+In knapp fünf Wochen gab es 25 Versionen.
 
 | Version | Datum | Was dazukam |
 |---|---|---|
@@ -60,6 +79,8 @@ In knapp fünf Wochen gab es 23 Versionen.
 | 2.8, 2.8.1 | 24. Dez. | Ampeln, neue Tiere, Statistik, Flussmündungen |
 | 2.8.2 | 24. Dez. | Absturz nach Autowechsel behoben |
 | **2.9** | 25. Dez. | Ruckler behoben, Karte und Menü neu |
+| 2.9.1 | 27. Dez. | Menü mit Controller, Vollbild, Updates von selbst |
+| 2.9.2 | 27. Dez. | Zehn Easter Eggs mit Abspann |
 
 ## Gebaut mit Claude
 

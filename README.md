@@ -6,13 +6,13 @@ Ein Open-World-Rennspiel auf einer eigenen Insel. Angefangen hat es als kleines 
 
 ## In Bewegung
 
-Ein Klick auf das Bild führt zum ganzen Video mit Ton.
+Ein Klick auf das Bild startet das ganze Video mit Ton.
 
 | | |
 |---|---|
-| [![Rennen auf der Küstenstrasse](bilder/rennen.webp)](videos/rennen.mp4) | [![Verfolgung in der Nacht mit Strassensperre](bilder/verfolgung.webp)](videos/verfolgung.mp4) |
+| [![Rennen auf der Küstenstrasse](bilder/rennen.webp)](https://a555ferrari.github.io/neon-rush-3d-showcase/videos/rennen.mp4) | [![Verfolgung in der Nacht mit Strassensperre](bilder/verfolgung.webp)](https://a555ferrari.github.io/neon-rush-3d-showcase/videos/verfolgung.mp4) |
 | **Küstenrennen:** vom fünften auf den dritten Platz | **Verfolgung:** mitten durch die Strassensperre |
-| [![Drift auf der Passstrasse](bilder/drift.webp)](videos/drift.mp4) | [![Fahrt durch Regen und Schnee](bilder/wetter.webp)](videos/wetter.mp4) |
+| [![Drift auf der Passstrasse](bilder/drift.webp)](https://a555ferrari.github.io/neon-rush-3d-showcase/videos/drift.mp4) | [![Fahrt durch Regen und Schnee](bilder/wetter.webp)](https://a555ferrari.github.io/neon-rush-3d-showcase/videos/wetter.mp4) |
 | **Drift** auf der Passstrasse | **Wetter:** unten Regen, in den Bergen Schnee |
 
 ## Die Insel

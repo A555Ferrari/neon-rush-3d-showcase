@@ -37,20 +37,33 @@ Technik: Godot 4.7, GDScript, Blender, Python und C. Läuft auf Mac und Windows,
 
 ## Vom ersten Start bis heute
 
+In knapp fünf Wochen gab es 23 Versionen.
+
 | Version | Datum | Was dazukam |
 |---|---|---|
-| 1.0 | 23. November 2026 | Erste fahrbare Version |
-| 1.9 | 23. Dezember | Computergegner, Polizei, Drift-Wertung |
-| 2.1 | 23. Dezember | Komplett neue Insel mit Autobahn, zwei Städten und Dörfern |
-| 2.5 | 24. Dezember | Navi, Geisterauto, Drag-Rennen, Gewitter und Schnee |
-| 2.6 | 24. Dezember | Schweizer Verkehrsschilder und Tempolimits |
-| 2.7 | 24. Dezember | Tankstellen, Gletschertunnel, Fussgänger und Baustellen |
-| 2.8 | 24. Dezember | Ampeln, neue Tiere, Statistik |
-| 2.9 | 25. Dezember | Ruckler behoben, Karte und Menü neu |
+| **1.0** | 23. Nov. 2026 | Erste fahrbare Version |
+| 1.1 | 23. Nov. | Polizei, Wetter, Schaden und Tuning |
+| 1.2 | 23. Nov. | Grosse Karte, Meer, realistischere Stadt |
+| 1.4 | 23. Nov. | Rennstrecke und Rallye |
+| 1.5, 1.6 | 23. Nov. | Drift-Strecke, fünf neue Autos, Rundenzeiten |
+| 1.7 | 23. Dez. | Strecken und Kreuzungen repariert, startet doppelt so schnell |
+| 1.8 | 23. Dez. | Driften, Arcade und Simulation fahren sich verschieden |
+| 1.9, 1.9.1 | 23. Dez. | Computergegner, Drift-Wertung, deutlich flüssiger |
+| **2.0** | 23. Dez. | 30 neue Strassen, der Verkehr biegt ab |
+| 2.1, 2.1.1 | 23. Dez. | Komplett neue Insel mit Autobahn und zwei Städten |
+| 2.2 | 23. Dez. | Strandpiste rund um die Insel, neue Motorsounds |
+| 2.3 | 24. Dez. | 28 Kreuzungen neu gebaut, alle Autos geprüft |
+| 2.4 | 24. Dez. | Breitere Strassen, Autobahn-Einfahrten, Wegweiser |
+| 2.5 | 24. Dez. | Navi, Geisterauto, Drag-Rennen, Gewitter und Schnee |
+| 2.6 | 24. Dez. | 900 Schweizer Verkehrsschilder und Tempolimits |
+| 2.7 | 24. Dez. | Tankstellen, Gletschertunnel, Fussgänger, Baustellen |
+| 2.8, 2.8.1 | 24. Dez. | Ampeln, neue Tiere, Statistik, Flussmündungen |
+| 2.8.2 | 24. Dez. | Absturz nach Autowechsel behoben |
+| **2.9** | 25. Dez. | Ruckler behoben, Karte und Menü neu |
 
 ## Gebaut mit Claude
 
-Den grössten Teil des Codes hat Claude (Anthropic) geschrieben. Von mir kommen die Wünsche, das Testfahren und sehr viele Screenshots mit «das hier stimmt noch nicht».
+Den grössten Teil des Codes hat Claude (Anthropic) geschrieben. Von mir kam überraschend wenig davon. Mühe und Zeit hat es mich trotzdem gleich viel gekostet.
 
 ## Warum gibt es hier keinen Code?
 

@@ -1,5 +1,7 @@
 # Neon Rush 3D
 
+**Deutsch** | [English](README.en.md)
+
 ![Rennen auf der Küstenstrasse, im Hintergrund verschneite Berge](bilder/rennen.jpg)
 
 Ein Open-World-Rennspiel auf einer eigenen Insel. Angefangen hat es als kleines Browserspiel in einer einzigen HTML-Datei. Dann wollte ich echtes 3D und habe im November 2026 in Godot von vorne begonnen. Alle Bilder und Videos hier sind direkt aus dem Spiel.
